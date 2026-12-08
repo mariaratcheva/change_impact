@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html class="frame" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+	<title>Common Manipulation Risks </title>
+
+	<!-- JQUERY -->
+	<script type="text/javascript" src="../../lib/jquery/jquery.min.js"></script>
+	<!-- BOOTSTRAP -->
+	<link type="text/css" rel="stylesheet" href="../../lib/bootstrap/css/bootstrap.min.yeti.css">
+	<script type="text/javascript" src="../../lib/bootstrap/js/bootstrap-3.4.1.min.js"></script>
+	<!-- REPORT SPECIFIC -->
+	<link type="text/css" rel="stylesheet" href="../../css/model.css">
+	<link type="text/css" rel="stylesheet" href="../../css/i18n.css">
+	<script type="text/javascript" src="../../js/frame.js"></script>
+	<script type="text/javascript" src="../../js/imageMapResizer.min.js"></script>
+</head>
+
+<body>
+	<div class="panel panel-default root-panel">
+
+		<div class="panel-heading root-panel-heading">
+            <!-- Name -->
+               <b>Common Manipulation Risks </b>
+
+            <!-- If a View with Viewpoint -->
+			   (<span class="i18n-elementtype-Grouping"></span>)
+			   <a class="glyphicon glyphicon-info-sign" id="hint-Grouping" target="hint"></a>
+		</div>
+
+		<div class="panel-body root-panel-body">
+		    <!-- If this is a digram model (has children and no bounds) show the image -->
+
+			<div role="tabpanel">
+				<!-- Nav tabs -->
+				<ul class="nav nav-tabs" role="tablist">
+                    <!-- Purpose / Documentation / Content -->
+					   <li role="presentation" class="active"><a href="#documentation" aria-controls="documentation" role="tab" data-toggle="tab" class="i18n-documentation"></a></li>
+
+                    <!-- Properties -->
+                    <li role="presentation"><a href="#properties" aria-controls="properties" role="tab" data-toggle="tab" class="i18n-properties"></a></li>
+
+                    <!-- Analysis -->
+                    	<li role="presentation"><a href="#analysis" aria-controls="analysis" role="tab" data-toggle="tab" class="i18n-analysis"></a></li>
+
+				</ul>
+
+				<!-- Tab panes -->
+				<div class="tab-content">
+					<div role="tabpanel" class="tab-pane active" id="documentation">
+						<div class="convertlinks documentation" style="white-space:pre-wrap">Every agent, AI tool, and orchestrator must authenticate using short-lived, cryptographically signed workload identities (e.g., SPIFFE/SPIRE, mTLS, or signed JWTs) rather than static API keys or prompt-declared roles.
+
+</div>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="properties">
+						<table class="table table-striped table-hover table-condensed">
+							<thead>
+								<tr>
+									<th class="i18n-key"></th>
+									<th class="i18n-value"></th>
+								</tr>
+							</thead>
+							<tbody>
+							</tbody>
+						</table>
+					</div>
+					<div role="tabpanel" class="tab-pane" id="analysis">
+						<table class="table table-striped table-hover table-condensed" id="used-in-views">
+							<thead>
+								<tr><th colspan="2" class="i18n-used-in-views" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-viewpoint"></th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr id="used-in-views-id-34ba45be18c34ec6ac305667949b9bd1">
+																	<td><a href="../views/id-34ba45be18c34ec6ac305667949b9bd1.html" target="view" title="AI Security Taxonomy"> AI Security Taxonomy </a></td>
+																	<td><span class="i18n-viewpoint-" /></td>
+																</tr>
+							</tbody>
+						</table>
+						<table class="table table-striped table-hover table-condensed" id="model-relations">
+							<thead>
+								<tr><th colspan="4" class="i18n-model-relations" /></tr>
+								<tr>
+									<th class="i18n-name"></th>
+									<th class="i18n-type"></th>
+									<th class="i18n-source"></th>
+									<th class="i18n-target"></th>
+								</tr>
+							</thead>
+							<tbody>
+									<tr>
+											<td><a href="../elements/id-8d3eb3d3b921457abf7d2d39fc28c4a8.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-a661065dd7f54d308f9dee804db313ff.html" target="element"> SABSA Business Attributes</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-57f9e2f7562549c3a137a0461d5b2690.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-fa9d9b06aaf24255837cc33b3e473b44.html" target="element"> SABSA Business Attributes</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-8f68626f7eb44e26be2efe9be521b354.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-e7b0ae3347934f489806a8c01cb801da.html" target="element"> Control Actions / Requirements</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-f1fb12560f56414bb485c6294a92c725.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-f5b0fe3989cb4f3db8c1e54877980992.html" target="element"> Control Actions / Requirements</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-1df089d84bcc4f8fbdedc6294fa78875.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-a2510dbc0ee54d34ba357be4a395a9f2.html" target="element"> Control Actions / Requirements</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-647240c9bea4414193ac08fdc58b0bd4.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-b69c4d65be7549bdbf9bb3192f0d370f.html" target="element"> Control Actions / Requirements</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-7da8a167aaa54ef7b85413b421f4dea0.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-9039d388be1b4d8185e9b3b1a5e5b81c.html" target="element"> Control Actions / Requirements</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-369425fb06054837bd851d97768917ee.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-e3805afade3d4653964b47d2c9536105.html" target="element"> &lt;&lt;Risk&gt;&gt;Masquerading / Obfuscation / Impersonation </a></td>
+										</tr><tr>
+											<td><a href="../elements/id-cab0aec61f004baa87200c8feee71f26.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-9f9adf31f8c54de6a3f021a7fc412bcf.html" target="element"> &lt;Risk&gt;&gt;Memory / Configuration Persistence </a></td>
+										</tr><tr>
+											<td><a href="../elements/id-5644f0dfd1f24bfa80d6e4396b8af866.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-0da7c94cae9f4e1cad240abc66788b1c.html" target="element"> SABSA Business Attributes</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-ab0334e5b6c24e4887a2ad090e9cbf75.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-13ae86aba9bc43e3abbc95ac74f1be92.html" target="element"> &lt;&lt;Risk&gt;&gt;Goal Hijacking (Prompt Injection, Jailbreak) </a></td>
+										</tr><tr>
+											<td><a href="../elements/id-35cdaef5906549beb13d599aec076edf.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-43e9247b4b9e4ed6ae7e0e0f0b78247f.html" target="element"> &lt;&lt;Risk&gt;&gt; Agentic Autonomy Failures (Misuse, Misalignment, Drift) </a></td>
+										</tr><tr>
+											<td><a href="../elements/id-ebfd67ae74f3498f9acfbe98ce34883d.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-b145790a02ba46b8a355e21a5d9114ee.html" target="element"> &lt;&lt;Risk&gt;&gt;Communication Compromise </a></td>
+										</tr><tr>
+											<td><a href="../elements/id-4979765ce1a440fb9ede2f1adfef5e01.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-6cd9d8b5cd8b4a939956f6d19de362d8.html" target="element"> SABSA Business Attributes</a></td>
+										</tr><tr>
+											<td><a href="../elements/id-586f30b644494879a1e7a7311c4a6107.html" target="element" title=""></a></td>
+											<td><span class="i18n-elementtype-AggregationRelationship" /></td>
+											<td><a href="../elements/id-af6e6cdcbdb9482a838098314b8cab8c.html" target="element"> Common Manipulation Risks </a></td>
+											<td><a href="../elements/id-1c13d26921914a69b3835fe3e21128f9.html" target="element"> SABSA Business Attributes</a></td>
+										</tr>
+							</tbody>
+						</table>
+					</div>
+			  </div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">imageMapResize();</script>
+</body>
+</html>
